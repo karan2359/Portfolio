@@ -1,0 +1,795 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(0, 0, 33);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Header */
+nav {
+    background-color: rgb(6, 6, 60);
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+nav ul {
+    display: flex;
+    gap: 1rem;
+}
+
+nav ul li {
+    list-style: none;
+    color: white;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover {
+    font-size: 1.02rem;
+    color: rgb(202, 202, 220);
+}
+
+/* Main Content */
+.top-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2rem;
+}
+
+.info {
+    max-width: 35%;
+    height: auto;
+    padding: 5rem 0;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.pic {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 35%;
+
+
+}
+
+.pic img {
+    border-radius: 50%;
+    /* height: 250px; */
+    width: 64%;
+    margin: auto;
+    box-sizing: border-box;
+}
+
+.info span {
+    color: violet;
+}
+
+/* Button Styles */
+button {
+
+    background-color: rgb(7, 7, 75);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+    background-color: rgb(41, 0, 107);
+    transform: scale(1.04);
+}
+
+button a {
+    text-decoration: none;
+    color: white;
+}
+
+
+/* HR Tag CSS */
+hr {
+    margin: 2rem;
+    height: 4px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgb(8, 8, 120);
+}
+
+section {
+    margin: 4rem 0;
+}
+
+.about-experience .heading {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+}
+
+.heading h2 {
+    display: flex;
+}
+
+.heading img {
+    background-color: white;
+    width: 30px;
+    margin: 0 6px;
+    /* border-radius: 10px; */
+}
+
+/* Box Styles */
+.box {
+    display: flex;
+    justify-content: space-around;
+    /* align-items: center; */
+    border-top: 1px solid white;
+    margin: 1rem 9rem;
+}
+
+.vertical {
+    border: 1px solid white;
+    height: 30px;
+}
+
+.edu-details {
+    display: flex;
+    justify-content: space-around;
+    margin: 1rem 9rem;
+}
+
+.edu-name {
+    width: 170px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    line-height: 27px;
+}
+
+.edu-year {
+    color: rgb(116, 160, 163);
+}
+
+.edu-info {
+    font-size: 0.8rem;
+}
+
+.bca-info {
+    font-size: 0.8rem;
+    /* position: absolute; */
+    left: 17%;
+}
+
+/* Certificate Section CSS */
+.certificate {
+    padding: 30px;
+    margin: 1rem;
+    border: 1px solid blue;
+    border-radius: 10px;
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+    gap: 30px;
+    overflow-y: scroll;
+
+}
+
+.certi {
+
+    border: 1px double rgb(84, 68, 71);
+    border-radius: 20px;
+    height: 12rem;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.cft-sec .name,
+.source,
+.date {
+    /* overflow-y: hidden; */
+    font-size: smaller;
+}
+
+/* .cft-sec{
+ } */
+
+.cft-img img {
+    border-radius: 5%;
+    height: 120px;
+}
+
+/* Project section CSS */
+.project_info {
+    border: 1px solid rgb(7, 89, 85);
+    margin: 0 1rem;
+}
+
+span {
+    color: #82497e;
+}
+
+.project_title {
+    margin: 1rem;
+    font-size: larger;
+    font-weight: bold;
+}
+
+.project_detail {
+    margin: 1rem;
+}
+
+.coding_lang {
+    margin: 1rem;
+    font-size: small;
+}
+
+/* Footer CSS */
+footer {
+    height: 22vh;
+    background-color: #020e42;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer>ul {
+    display: flex;
+    gap: 20px;
+}
+
+footer>ul>li {
+    list-style: none;
+}
+
+.LinkedIn a {
+    text-decoration: none;
+    color: white;
+}
+
+/* About Section */
+.Self_Details {
+    margin: 1rem;
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: space-around;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* album.html CSS */
+
+h1 {
+    margin: 2rem;
+}
+
+.holder {
+    margin: 2rem;
+    padding: 1rem;
+    border: 2px solid blue;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+    gap: 30px 0;
+}
+
+.folders {
+    border: 1px solid blue;
+    height: 230px;
+    width: 230px;
+}
+
+.img {
+    max-width: 100%;
+}
+
+/* Responsive Screen CSS */
+
+@media (max-width: 1032px) {
+    * {
+        font-size: larger;
+    }
+
+    nav {
+        font-size: large;
+        height: 240px;
+    }
+
+    .top-section {
+        padding: 1rem;
+    }
+
+    .info {
+        font-size: larger;
+    }
+
+    .pic {
+        max-width: 35%;
+    }
+
+    .pic img {
+        width: 140%;
+    }
+
+    section {
+        margin: 3rem;
+    }
+
+    .info {
+        margin-bottom: 0rem;
+        padding: 0;
+    }
+
+    .top-section {
+        padding: 5%;
+    }
+
+    .btn {
+        padding: 2px 9px;
+        margin: 2px;
+    }
+
+
+    button a {
+        font-size: xx-large;
+    }
+
+    hr {
+        margin: 25px;
+    }
+
+    .edu-name {
+        line-height: 48px;
+        font-size: xx-large;
+    }
+
+    .edu-year {
+        font-size: unset;
+    }
+
+    .edu-details {
+        margin: 1rem 3rem;
+    }
+
+    .box {
+        margin: 1rem 3rem;
+
+    }
+
+    .cft-sec .name,
+    .source,
+    .date {
+        font-size: medium;
+    }
+
+    .edu-info,
+    .bca-info {
+        font-size: 1.3rem;
+    }
+
+    .heading img {
+        width: 50px;
+    }
+
+    .project_info {
+        font-size: x-large;
+    }
+
+    .coding_lang {
+        font-size: smaller;
+    }
+
+    .Self_Details {
+        font-size: large;
+        flex-direction: column;
+    }
+
+    .name,
+    .address,
+    .LinkedIn p a,
+    #contact li {
+        font-size: x-large;
+    }
+}
+
+@media (max-width: 960px) {
+    * {
+        font-size: larger;
+    }
+
+    nav {
+        font-size: large;
+        height: 185px;
+    }
+
+    .top-section {
+        padding: 1rem;
+    }
+
+    .info {
+        font-size: smaller;
+    }
+
+    .pic {
+        max-width: 35%;
+    }
+
+    nav ul li a {
+        font-size: smaller;
+    }
+
+    .pic img {
+        width: 140%;
+    }
+
+    .contact-btn {
+        margin: 25px 0px;
+    }
+
+    section {
+        margin: 3rem;
+    }
+
+    .info {
+        margin-bottom: 0rem;
+        padding: 0;
+    }
+
+    .top-section {
+        padding: 5%;
+    }
+
+    .btn {
+        padding: 2px 9px;
+        margin: 2px;
+    }
+
+
+
+    button a {
+        font-size: x-large;
+    }
+
+    hr {
+        margin: 25px;
+    }
+
+    .edu-name {
+        line-height: 48px;
+        font-size: xx-large;
+    }
+
+    .edu-year {
+        font-size: unset;
+    }
+
+    .edu-details {
+        margin: 1rem 3rem;
+    }
+
+    .box {
+        margin: 1rem 3rem;
+
+    }
+
+    .edu-info,
+    .bca-info {
+        font-size: 1.3rem;
+    }
+
+    .heading img {
+        width: 50px;
+    }
+
+    .heading h2 {
+        font-size: smaller;
+    }
+
+    .project_info {
+        font-size: x-large;
+    }
+
+    .cft-sec .name,
+    .source,
+    .date {
+        /* overflow-y: hidden; */
+        font-size: large;
+    }
+
+    .coding_lang {
+        font-size: smaller;
+    }
+
+    .Self_Details {
+        font-size: large;
+        flex-direction: column;
+        margin: 3px;
+    }
+
+    .name,
+    .address,
+    .LinkedIn p a,
+    #contact li {
+        font-size: x-large;
+    }
+
+}
+
+@media (max-width: 769px) {
+    * {
+        font-size: xx-large;
+    }
+
+    nav {
+        height: 135px;
+    }
+
+    .pic,
+    .info {
+        max-width: 35%;
+    }
+
+    section {
+        margin: 1rem;
+    }
+
+    .info {
+        margin-bottom: 0rem;
+        padding: 0;
+
+    }
+
+    .menu ul a {
+        font-size: large;
+    }
+
+    h1 {
+        margin: 1rem;
+    }
+
+    .top-section {
+        padding: 5%;
+    }
+
+    .btn {
+        font-size: smaller;
+        padding: 2px 9px;
+        margin: 2px
+    }
+
+    button a {
+        font-size: smaller;
+    }
+
+    hr {
+        margin: 20px;
+    }
+
+    .heading img {
+        width: 55%;
+    }
+
+    .heading p {
+        width: 25%;
+        /* margin: 2px; */
+    }
+
+    span {
+        font-size: x-large;
+    }
+
+    .box {
+        margin: 1rem 2rem;
+    }
+
+    .edu-details {
+        margin: 1rem 2rem;
+    }
+
+    .about-experience .heading {
+        padding: 0;
+    }
+
+    .edu-info,
+    .bca-info,
+    .score {
+        font-size: small;
+    }
+
+    .edu-name {
+        line-height: 24px;
+        font-size: large;
+    }
+
+    .project_info {
+        margin: 0;
+    }
+
+    .project_title {
+        margin: 5px;
+        font-size: smaller;
+    }
+
+    .project_detail,
+    .coding_lang {
+        font-size: medium;
+        margin: 5px;
+    }
+
+    footer {
+        height: 20vh;
+        font-size: small;
+        gap: 5px;
+    }
+
+    .Self_Details {
+        margin: 3px;
+
+    }
+
+    .Soft-skill,
+    .Tech-skill {
+        font-size: large;
+        margin: 3px;
+    }
+
+    .name,
+    .address,
+    .LinkedIn p a,
+    #contact li {
+        font-size: large;
+    }
+}
+
+@media (max-width: 420px) {
+    * {
+        font-size: large;
+    }
+
+    nav {
+        height: 90px;
+    }
+
+    nav ul li a {
+        font-size: small;
+    }
+
+    nav ul li a:hover {
+        font-size: small;
+        color: white;
+    }
+
+    .menu ul a {
+        font-size: small;
+    }
+
+    .pic,
+    .info {
+        max-width: 35%;
+        font-size: xx-small;
+    }
+
+    h1 {
+        font-size: large;
+        margin: 15px;
+    }
+
+    .info {
+        max-width: fit-content;
+    }
+
+    .contact-btn {
+        margin: 10px 0px;
+    }
+
+    /* .pic img {
+        width: 55%;
+    } */
+
+    section {
+        margin: 10px;
+    }
+
+    .top-section {
+        padding: 5%;
+        flex-direction: column;
+    }
+
+    .horizontal {
+        display: flex;
+    }
+
+    .box {
+        /* height:95vw; */
+        border-left: 1px solid white;
+        flex-direction: column;
+        border-top: none;
+        margin: 1rem;
+
+    }
+
+    .edu-details {
+        flex-direction: column;
+        gap: 1rem;
+        margin: 2rem 1rem;
+    }
+
+    .edu-name {
+        width: 275px;
+        color: white;
+        border: 1px solid #666;
+        border-radius: 5px;
+        margin: 2px;
+    }
+
+    .bca-info,
+    .edu-info {
+        color: goldenrod;
+    }
+
+    .vertical {
+        /* display: none; */
+        height: 1px;
+        width: 1.5rem;
+    }
+
+    .Soft-skill,
+    .Tech-skill {
+        font-size: medium;
+        margin: 3px;
+    }
+
+    span {
+        font-size: large;
+    }
+
+    footer {
+        margin-top: 22px;
+        height: 18vh;
+    }
+
+    footer span {
+        font-size: small;
+    }
+
+    footer ul {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .divider {
+        display: none;
+    }
+
+    .name,
+    .address,
+    .LinkedIn p a,
+    #contact li {
+        font-size: x-small;
+    }
+
+}
